@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Montserrat", sans-serif;
+}
+
+/* Banner */
+.hero {
+    background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') no-repeat center;
+    background-size: cover;
+    height: 500px;
+    color: white;
+    display: flex;
+    align-items: center;
+}
+
+.search-box {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Card tour */
+.tour-card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.price {
+    color: red;
+    font-weight: bold;
+}
+
+footer {
+    background: #222;
+    color: white;
+    padding: 20px 0;
+}
+
+
+/* sub header */
+.subHeader {
+    background-color: #DAEFFF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 50px;
+    height: 30px;
+}
+.leftSubHeader {
+    display: flex;
+    align-items: center;
+}
+.leftSubHeader a {
+    color: red;
+    font-size: 1rem;
+    font-weight: 800;
+    text-decoration: none;
+}
+.leftSubHeader i {
+    font-size: 1.2rem;
+}
+.leftSubHeader p {
+    margin-left: 6px;
+}
+
+
+.rightSubHeader{
+    display: flex;
+    align-items: center;
+}
+.rightSubHeader a {
+    display: inline-block;
+    text-decoration: none;
+    color: black;
+}
+
+.rightSubHeader img {
+    width: 1.4rem;
+}
+.rightSubHeader i {
+    font-size: 1.5rem;
+    margin-left: 5px;
+    margin-top: 5px;
+}
+
+.hero {
+    position: relative;
+}
+
+.hero .container .search-box {
+    position: absolute;
+    width: 80%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.nuttop {
+    visibility: hidden;
+}
+.nuttop i {
+    color: burlywood;
+    font-size: 3rem;
+    cursor: pointer;
+    position: fixed;
+    bottom: 0.8rem;
+    right: 1rem;
+}
+
+.footer {
+    background-color: #222;
+    color: white;
+    padding: 20px 0px;
+}
+
+.active {
+    visibility: visible;
+}
+
+.active-menu {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 10;
+}

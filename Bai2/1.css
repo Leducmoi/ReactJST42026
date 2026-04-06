@@ -1,0 +1,38 @@
+* {
+    font-family: "Montserrat", sans-serif;
+}
+
+.cha{
+    width: 700px;
+    height: 300px;
+    border: 2px solid red;
+    position: relative;
+}
+
+.con1 {
+    width: 150px;
+    height: 100px;
+    background-color: blue;
+    position: absolute;
+    top : 50px;
+    left: 220px;
+    z-index: 10;
+}
+.con2 {
+    width: 100px;
+    height: 100px;
+    background-color: green;
+    position: absolute;
+    top : 50px;
+    left: 370px;
+    z-index: 1;
+}
+.con3 {
+    width: 200px;
+    height: 100px;
+    background-color: yellow;
+    position: absolute;
+    top : 50px;
+    left: 220px;
+    z-index: 1;
+}

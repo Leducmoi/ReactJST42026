@@ -1,0 +1,132 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.khoi {
+    width: 300px;
+    height: 200px;
+    background-color: red;
+}
+
+@media (max-width:780px) {
+    .khoi {
+        background-color: blue;
+        width: 200px;
+        height: 100px;
+    }
+
+}
+
+@media (max-width: 480px) {
+    .khoi {
+        background-color: green;
+        width: 100px;
+        height: 50px;
+    }
+    #menu-bar {
+        display: initial;
+        margin: 5px;
+    }
+    header nav {
+        display: none;
+    }
+    header {
+        text-align: center;
+    }
+}
+
+.box {
+    /* width: 300px; */
+    height: 200px;
+    background-color: gray;
+    justify-content: center;
+    display: flex;
+}
+
+.box-item {
+    width: 50%;
+    height: 100%;
+    background-color: black;
+}
+
+.khung {
+    width: 30vw;
+    height: 150vh;
+    background-color: tomato;
+    z-index: 5;
+    text-align: center;
+}
+
+.abc {
+    width: 50px;
+    height: 50px;
+    background-color: darkblue;
+    border-radius: 50%;
+    /* Gọi hiệu ứng */
+    animation: zoom 1.5s infinite;
+    position: fixed;
+    right: 5px;
+    bottom: 10px;
+}
+
+
+/* viết hiệu ứng */
+@keyframes zoom {
+    0%{transform: scale(1);}
+    50%{transform: scale(1.5);}
+    100%{transform: scale(1);}
+}
+
+.khung i {
+    font-size: 2rem;
+    color: wheat;
+    /* annimation */
+    animation: arrowdown 1.5s infinite;
+}
+
+@keyframes arrowdown {
+    from{
+        transform: translateY(-10px);
+        opacity: 1;
+    }
+    to{
+        transform: translateY(30px);
+        opacity: 0.1;
+    }
+}
+
+header {
+    height: 5vw;
+    background-color: orange;
+    width: 100%;
+    position: relative;
+}
+
+header nav {
+    text-align: center;
+    
+}
+
+header ul li {
+    display: inline-block;
+    
+}
+
+header a {
+    text-decoration: none;
+    color: white;
+    padding: 7px 15px;
+    display: inline-block;
+}
+
+#menu-bar {
+    font-size: 2rem;
+    cursor: pointer;
+    color: red;
+    border: 1px solid white;
+    border-radius: 0.2rem;
+    display: none;
+}
+
+
